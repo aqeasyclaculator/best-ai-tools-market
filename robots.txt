@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://aqeasyclaculator.github.io/random-saas/sitemap.xml
+Sitemap: https://aqeasyclaculator.github.io/best-ai-tools-market/sitemap.xml
